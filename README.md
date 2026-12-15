@@ -169,4 +169,4 @@ docs/                      Architecture, roadmap, benchmark contract
 
 ## Author
 
-[Hrushi Bhanvadiya](https://hrushi-bhanvadiya.vercel.app) (ઋષિ ભાણવડીયા), also known as Rushi and Hrushi2501. See the portfolio for project context and contact links.
+[Hrushi Bhanvadiya](https://www.hrushi.tech/projects/github/#repo-rag-financial) (ઋષિ ભાણવડીયા), also known as Rushi and Hrushi2501. See the portfolio for project context and contact links.
